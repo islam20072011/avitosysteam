@@ -65,6 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="ru"
+      data-scroll-behavior="smooth"
       className={`${onest.variable} ${unbounded.variable} ${jetbrains.variable} antialiased`}
     >
       <body className="min-h-screen bg-paper text-ink">

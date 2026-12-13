@@ -4,7 +4,7 @@ import { DashboardShell } from "@/components/app/dashboard-shell";
 
 export const metadata: Metadata = {
   title: {
-    default: "Кабинет",
+    default: "Обзор — Оборот",
     template: "%s — Оборот",
   },
   description: "Демо-кабинет системы Оборот: закупки, склад, заказы и финансы.",
