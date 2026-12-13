@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://oborot.example";
+  const base = "https://avitomarkettrack.ru";
   const now = new Date();
 
   return [

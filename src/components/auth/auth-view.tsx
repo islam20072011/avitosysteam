@@ -152,7 +152,7 @@ export function AuthView({ mode }: { mode: "login" | "register" }) {
                   type="email"
                   autoComplete="email"
                   placeholder="you@shop.ru"
-                  defaultValue={isLogin ? "hello@oborot.demo" : ""}
+                  defaultValue={isLogin ? "hello@avitomarkettrack.demo" : ""}
                   className="h-10 bg-white text-[13px]"
                   required
                 />

@@ -50,7 +50,7 @@ export default function NotFound() {
 
         <div className="mt-14 flex items-end justify-between gap-6 border-t border-white/10 pt-6">
           <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-white/30">
-            оборот / ос · демо-версия
+            amt / демо-версия
           </p>
           <Barcode className="h-10 text-white/20" bars={22} />
         </div>

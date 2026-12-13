@@ -3,7 +3,7 @@ import { AuthView } from "@/components/auth/auth-view";
 
 export const metadata: Metadata = {
   title: "Вход",
-  description: "Вход в демо-кабинет Оборот: закупки, склад, объявления и продажи на Авито.",
+  description: "Вход в демо-кабинет AvitoMarketTrack: закупки, склад, объявления и продажи на Авито.",
 };
 
 export default function LoginPage() {

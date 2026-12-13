@@ -105,7 +105,7 @@ export function Hero() {
               transition={{ duration: 0.7, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
               className="mt-7 max-w-[46ch] text-[17px] leading-relaxed text-white/60"
             >
-              Поставщики, закупки, приёмка, остатки, объявления и заказы на Авито. Оборот ведёт
+              Поставщики, закупки, приёмка, остатки, объявления и заказы на Авито. AvitoMarketTrack ведёт
               каждый заказ от накладной до прибыли — без таблиц и потерянных статусов.
             </motion.p>
 
@@ -186,7 +186,7 @@ function HeroWindow({ stage, reduce }: { stage: number; reduce: boolean }) {
   const currentEvents = events[stage];
 
   return (
-    <div className="relative" aria-label="Пример рабочего экрана системы Оборот">
+    <div className="relative" aria-label="Пример рабочего экрана системы AvitoMarketTrack">
       <div className="absolute -top-3 right-3 z-10 hidden items-center gap-2 rounded-md border border-line bg-white px-3 py-2 text-ink shadow-[0_12px_30px_-12px_rgba(0,0,0,.45)] sm:flex">
         <span className="h-2 w-2 rounded-full bg-mint" />
         <span className="font-mono text-[10px]">Авито Доставка · AVT8820194</span>
@@ -196,7 +196,7 @@ function HeroWindow({ stage, reduce }: { stage: number; reduce: boolean }) {
         <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
           <div className="flex items-center gap-2">
             <LogoMark className="h-5 w-5 rounded-[4px]" />
-            <span className="font-mono text-[10px] text-ink/60">оборот / пульс дня</span>
+            <span className="font-mono text-[10px] text-ink/60">amt / пульс дня</span>
           </div>
           <div className="flex items-center gap-2">
             <span className="hidden rounded-full bg-paper-deep px-2 py-0.5 font-mono text-[9px] text-muted-foreground sm:block">
@@ -248,7 +248,7 @@ function HeroWindow({ stage, reduce }: { stage: number; reduce: boolean }) {
                   Кроссовки Air Max 90
                 </p>
                 <p className="mt-1 truncate font-mono text-[10px] text-muted-foreground">
-                  OBR-SN-001 · 42 · 1 шт
+                  AMT-SN-001 · 42 · 1 шт
                 </p>
               </div>
               <div className="text-right">
@@ -385,7 +385,7 @@ function HeroWindow({ stage, reduce }: { stage: number; reduce: boolean }) {
 
         <div className="flex items-center justify-between border-t border-line bg-[#e9e9e1] px-4 py-2">
           <Barcode className="h-4 text-ink/35" bars={16} />
-          <span className="font-mono text-[8px] text-ink/35">OBR-2026-1213-0007</span>
+          <span className="font-mono text-[8px] text-ink/35">AMT-2026-1213-0007</span>
         </div>
       </div>
     </div>

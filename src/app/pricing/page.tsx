@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/marketing/site-footer";
 export const metadata: Metadata = {
   title: "Тарифы",
   description:
-    "Тарифы Оборот: бесплатный старт, подписка для продавца Авито и тариф для команды с несколькими аккаунтами.",
+    "Тарифы AvitoMarketTrack: бесплатный старт, подписка для продавца Авито и тариф для команды с несколькими аккаунтами.",
 };
 
 export default function PricingPage() {

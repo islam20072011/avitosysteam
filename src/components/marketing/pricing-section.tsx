@@ -271,7 +271,7 @@ export function PricingSection() {
               «Магазин».
             </p>
             <a
-              href="mailto:hello@oborot.app"
+              href="mailto:hello@avitomarkettrack.ru"
               className="inline-flex items-center gap-1.5 whitespace-nowrap text-[12.5px] font-medium text-cobalt"
             >
               Написать нам

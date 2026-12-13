@@ -65,7 +65,7 @@ export const suppliers: Supplier[] = [
 export const products: Product[] = [
   {
     id: "pr-1",
-    sku: "OBR-SN-001",
+    sku: "AMT-SN-001",
     title: "Кроссовки Air Max 90",
     category: "Обувь",
     cost: 5200,
@@ -79,7 +79,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-2",
-    sku: "OBR-JK-014",
+    sku: "AMT-JK-014",
     title: "Куртка утеплённая",
     category: "Одежда",
     cost: 4300,
@@ -93,7 +93,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-3",
-    sku: "OBR-BG-007",
+    sku: "AMT-BG-007",
     title: "Сумка кожаная",
     category: "Аксессуары",
     cost: 3100,
@@ -106,7 +106,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-4",
-    sku: "OBR-HP-021",
+    sku: "AMT-HP-021",
     title: "Наушники беспроводные",
     category: "Электроника",
     cost: 4200,
@@ -119,7 +119,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-5",
-    sku: "OBR-WT-003",
+    sku: "AMT-WT-003",
     title: "Смарт-часы Series 8",
     category: "Электроника",
     cost: 6800,
@@ -132,7 +132,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-6",
-    sku: "OBR-BP-012",
+    sku: "AMT-BP-012",
     title: "Рюкзак городской",
     category: "Аксессуары",
     cost: 2400,
@@ -145,7 +145,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-7",
-    sku: "OBR-SG-005",
+    sku: "AMT-SG-005",
     title: "Очки солнцезащитные",
     category: "Аксессуары",
     cost: 1200,
@@ -158,7 +158,7 @@ export const products: Product[] = [
   },
   {
     id: "pr-8",
-    sku: "OBR-SP-009",
+    sku: "AMT-SP-009",
     title: "Колонка портативная",
     category: "Электроника",
     cost: 3600,

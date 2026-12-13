@@ -77,17 +77,17 @@ export function SiteFooter() {
           <div className="lg:col-span-1">
             <p className="mono-label text-white/30">связь</p>
             <a
-              href="mailto:hello@oborot.app"
+              href="mailto:hello@avitomarkettrack.ru"
               className="mt-4 inline-block text-[13px] text-white/60 underline-offset-2 hover:text-white hover:underline"
             >
-              hello@oborot.app
+              hello@avitomarkettrack.ru
             </a>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-4 font-mono text-[10px] text-white/25">
-            <span>© 2026 оборот</span>
+            <span>© 2026 AvitoMarketTrack</span>
             <span className="hidden sm:inline">·</span>
             <span className="hidden sm:inline">ИП Смирнов А. В.</span>
           </div>

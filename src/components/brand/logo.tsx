@@ -26,34 +26,43 @@ export function Logo({
   className,
   tone = "dark",
   withMark = true,
+  compact = false,
 }: {
   className?: string;
   tone?: "dark" | "light";
   withMark?: boolean;
+  compact?: boolean;
 }) {
   return (
     <Link
       href="/"
-      className={cn("group inline-flex items-center gap-2.5", className)}
-      aria-label="Оборот — на главную"
+      className={cn(
+        "group inline-flex items-center",
+        compact ? "gap-1.5" : "gap-2.5",
+        className,
+      )}
+      aria-label="AvitoMarketTrack — на главную"
     >
-      {withMark ? <LogoMark /> : null}
+      {withMark ? <LogoMark className={compact ? "h-7 w-7 rounded-[6px]" : undefined} /> : null}
       <span
         className={cn(
-          "font-display text-[19px] font-bold leading-none tracking-[-0.05em] transition-colors",
+          "font-display font-bold leading-none tracking-[-0.045em] transition-colors",
+          compact ? "text-[11.5px]" : "text-[14.5px] sm:text-[16px]",
           tone === "light" ? "text-white" : "text-ink",
         )}
       >
-        оборот
+        AvitoMarketTrack
       </span>
-      <span
-        className={cn(
-          "mt-0.5 hidden font-mono text-[9px] leading-none tracking-[0.02em] sm:block",
-          tone === "light" ? "text-white/40" : "text-muted-foreground",
-        )}
-      >
-        / ос
-      </span>
+      {compact ? null : (
+        <span
+          className={cn(
+            "mt-0.5 hidden font-mono text-[9px] leading-none tracking-[0.02em] sm:block",
+            tone === "light" ? "text-white/40" : "text-muted-foreground",
+          )}
+        >
+          / amt
+        </span>
+      )}
     </Link>
   );
 }
