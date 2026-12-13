@@ -74,7 +74,7 @@ export function CtaSection() {
                     href="/dashboard"
                     className="font-mono text-[9px] text-white/40 underline-offset-2 hover:text-white/70 hover:underline"
                   >
-                    avitomarkettrack.demo / кабинет
+                    markettrack.demo / кабинет
                   </Link>
                 </div>
               </div>

@@ -347,7 +347,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
         <main className="mx-auto max-w-[1500px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8">{children}</main>
 
         <footer className="mx-auto flex max-w-[1500px] flex-col gap-2 px-4 pb-8 pt-4 font-mono text-[9px] text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <span>amt · демо-версия · данные не сохраняются между сессиями</span>
+          <span>mkt · демо-версия · данные не сохраняются между сессиями</span>
           <span className="flex items-center gap-2">
             <span className="h-1 w-1 rounded-full bg-mint" />
             система работает
@@ -403,7 +403,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
             <span>↑↓ навигация · ↵ открыть</span>
             <span className="flex items-center gap-1">
               <LogoMark className="h-3.5 w-3.5 rounded-[3px]" />
-              AvitoMarketTrack
+              MarketTrack
             </span>
           </div>
         </DialogContent>

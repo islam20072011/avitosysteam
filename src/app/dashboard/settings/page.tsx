@@ -73,9 +73,9 @@ const integrations = [
 ];
 
 const team = [
-  { name: "Алексей Ковалёв", email: "alex@avitomarkettrack.demo", role: "Владелец", initials: "АК", active: true },
-  { name: "Мария Соколова", email: "maria@avitomarkettrack.demo", role: "Закупки", initials: "МС", active: true },
-  { name: "Игорь Дёмин", email: "igor@avitomarkettrack.demo", role: "Склад", initials: "ИД", active: false },
+  { name: "Алексей Ковалёв", email: "alex@markettrack.demo", role: "Владелец", initials: "АК", active: true },
+  { name: "Мария Соколова", email: "maria@markettrack.demo", role: "Закупки", initials: "МС", active: true },
+  { name: "Игорь Дёмин", email: "igor@markettrack.demo", role: "Склад", initials: "ИД", active: false },
 ];
 
 export default function SettingsPage() {
@@ -120,7 +120,7 @@ export default function SettingsPage() {
 
           <div className="mt-3 hidden rounded-lg border border-line bg-paper p-4 xl:block">
             <p className="mono-label text-muted-foreground">версия</p>
-            <p className="mt-1 font-mono text-[10.5px]">amt 0.1 · демо</p>
+            <p className="mt-1 font-mono text-[10.5px]">mkt 0.1 · демо</p>
             <p className="mt-3 text-[10.5px] leading-relaxed text-muted-foreground">
               Облачная версия с базой данных, фотохранилищем и Авито API появится на следующем
               этапе.
@@ -212,7 +212,7 @@ function CompanyTab() {
     city: "Москва",
     address: "ул. Складовая, 14, склад 3",
     phone: "+7 900 000-00-00",
-    email: "hello@avitomarkettrack.demo",
+    email: "hello@markettrack.demo",
   });
 
   return (

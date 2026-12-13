@@ -25,10 +25,10 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://avitomarkettrack.ru"),
+  metadataBase: new URL("https://markettrack.ru"),
   title: {
-    default: "AvitoMarketTrack — учёт закупок, склада и продаж на Авито",
-    template: "%s — AvitoMarketTrack",
+    default: "MarketTrack — учёт закупок, склада и продаж на Авито",
+    template: "%s — MarketTrack",
   },
   description:
     "Система для продавцов Авито: поставщики, закупки, приёмка, остатки, объявления, заказы, доставка и прибыль в одном журнале операций.",
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ru_RU",
-    siteName: "AvitoMarketTrack",
-    title: "AvitoMarketTrack — вся перепродажа на Авито в одном экране",
+    siteName: "MarketTrack",
+    title: "MarketTrack — вся перепродажа на Авито в одном экране",
     description:
       "Закупки у поставщиков, остатки на складе, объявления и заказы на Авито. Одна система вместо таблиц и переписок.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AvitoMarketTrack — система учёта для продавцов Авито",
+    title: "MarketTrack — система учёта для продавцов Авито",
     description: "От накладной поставщика до прибыли по заказу.",
   },
 };

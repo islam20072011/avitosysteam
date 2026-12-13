@@ -30,7 +30,7 @@ const log = [
   { time: "12:04:11", text: "OAuth: доступ подтверждён", tone: "mint" },
   { time: "12:04:12", text: "Загружено 14 объявлений", tone: "plain" },
   { time: "12:04:13", text: "Новый заказ АВ-2087 · 8 900 ₽", tone: "cobalt" },
-  { time: "12:04:13", text: "Остаток AMT-SN-001: 12 → 11", tone: "plain" },
+  { time: "12:04:13", text: "Остаток MKT-SN-001: 12 → 11", tone: "plain" },
   { time: "12:04:14", text: "Синхронизация завершена · 0 ошибок", tone: "mint" },
 ];
 
@@ -58,7 +58,7 @@ export function IntegrationSection() {
               Ваш аккаунт Авито — часть системы<span className="text-cobalt">.</span>
             </h2>
             <p className="mt-6 max-w-[42ch] text-[16px] leading-relaxed text-muted-foreground">
-              Подключение по официальному API: вы подтверждаете доступ, дальше AvitoMarketTrack сам
+              Подключение по официальному API: вы подтверждаете доступ, дальше MarketTrack сам
               подтягивает объявления, заказы, остатки и статистику. Никаких ручных выгрузок и
               повторного ввода.
             </p>
@@ -104,7 +104,7 @@ export function IntegrationSection() {
                     <span className="h-2 w-2 rounded-full bg-line" />
                     <span className="h-2 w-2 rounded-full bg-line" />
                     <span className="ml-2 font-mono text-[10px] text-muted-foreground">
-                      amt / подключение аккаунта
+                      mkt / подключение аккаунта
                     </span>
                   </div>
                   <span className="font-mono text-[9px] text-muted-foreground">demo</span>

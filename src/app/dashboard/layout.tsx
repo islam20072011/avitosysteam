@@ -5,9 +5,9 @@ import { DashboardShell } from "@/components/app/dashboard-shell";
 export const metadata: Metadata = {
   title: {
     default: "Обзор",
-    template: "%s — AvitoMarketTrack",
+    template: "%s — MarketTrack",
   },
-  description: "Демо-кабинет системы AvitoMarketTrack: закупки, склад, заказы и финансы.",
+  description: "Демо-кабинет системы MarketTrack: закупки, склад, заказы и финансы.",
 };
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {

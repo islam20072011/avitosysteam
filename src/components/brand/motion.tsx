@@ -86,7 +86,7 @@ export function Marquee({
     <div className={cn("overflow-hidden", className)}>
       <div
         className="flex w-max items-center gap-10 will-change-transform"
-        style={reduce ? undefined : { animation: `amt-marquee ${speed}s linear infinite` }}
+        style={reduce ? undefined : { animation: `mkt-marquee ${speed}s linear infinite` }}
       >
         {line.map((item, i) => (
           <span key={`${item}-${i}`} className={cn("flex items-center gap-10 whitespace-nowrap", itemClassName)}>
@@ -95,7 +95,7 @@ export function Marquee({
           </span>
         ))}
       </div>
-      <style>{`@keyframes amt-marquee { to { transform: translateX(-50%); } }`}</style>
+      <style>{`@keyframes mkt-marquee { to { transform: translateX(-50%); } }`}</style>
     </div>
   );
 }

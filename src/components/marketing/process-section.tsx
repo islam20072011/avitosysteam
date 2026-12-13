@@ -116,7 +116,7 @@ export function ProcessSection() {
 
               <div className="mt-10 hidden items-center gap-3 lg:flex">
                 <Barcode className="h-5 text-white/20" bars={14} />
-                <span className="mono-label text-white/25">amt / flow</span>
+                <span className="mono-label text-white/25">mkt / flow</span>
               </div>
             </div>
           </div>

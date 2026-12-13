@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/dashboard", "/login", "/register"],
       },
     ],
-    sitemap: "https://avitomarkettrack.ru/sitemap.xml",
+    sitemap: "https://markettrack.ru/sitemap.xml",
   };
 }

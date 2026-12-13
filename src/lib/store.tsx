@@ -181,7 +181,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
     const code = input.category.slice(0, 2).toUpperCase();
     const product: Product = {
       id: `pr-${Date.now()}`,
-      sku: `AMT-${code}-${String(Math.floor(Math.random() * 900) + 100)}`,
+      sku: `MKT-${code}-${String(Math.floor(Math.random() * 900) + 100)}`,
       title: input.title,
       category: input.category,
       cost: input.cost,

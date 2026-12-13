@@ -41,17 +41,17 @@ export function Logo({
         compact ? "gap-1.5" : "gap-2.5",
         className,
       )}
-      aria-label="AvitoMarketTrack — на главную"
+      aria-label="MarketTrack — на главную"
     >
       {withMark ? <LogoMark className={compact ? "h-7 w-7 rounded-[6px]" : undefined} /> : null}
       <span
         className={cn(
           "font-display font-bold leading-none tracking-[-0.045em] transition-colors",
-          compact ? "text-[11.5px]" : "text-[14.5px] sm:text-[16px]",
+          compact ? "text-[13px]" : "text-[15.5px] sm:text-[17px]",
           tone === "light" ? "text-white" : "text-ink",
         )}
       >
-        AvitoMarketTrack
+        MarketTrack
       </span>
       {compact ? null : (
         <span
@@ -60,7 +60,7 @@ export function Logo({
             tone === "light" ? "text-white/40" : "text-muted-foreground",
           )}
         >
-          / amt
+          / mkt
         </span>
       )}
     </Link>

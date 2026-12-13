@@ -40,7 +40,7 @@ export function ShowcaseSection() {
               <span className="h-2 w-2 rounded-full bg-line" />
               <span className="h-2 w-2 rounded-full bg-line" />
               <span className="ml-3 hidden font-mono text-[10px] text-muted-foreground sm:block">
-                amt / рабочее пространство
+                mkt / рабочее пространство
               </span>
             </div>
             <span className="font-mono text-[9px] text-muted-foreground">демо-режим</span>

@@ -174,7 +174,7 @@ export function SiteHeader() {
               </div>
             </nav>
             <div className="wrap flex items-center justify-between py-8 font-mono text-[11px] text-white/40">
-              <span>amt / ос</span>
+              <span>mkt / ос</span>
               <span>демо-версия</span>
             </div>
           </motion.div>
